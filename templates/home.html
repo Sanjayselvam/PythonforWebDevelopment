@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <p>Total views: {{ views }}</p>
+    {% if popular %}
+    <p>This is a popular site</p>
+    {% else %}
+    <p>This is a new site</p>
+    {% endif %}
+
+    <h2>Recent Posts:</h2>
+    <ul>
+        {% for post in posts %}
+        <li>{{ posts }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/about">About</a> | <a href="/contact">Contact</a>
+</body>
+</html>
